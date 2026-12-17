@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="WFC_Tile" load_steps=2 format=3 uid="uid://bdfsu6va2a88g"]
+
+[ext_resource type="Script" uid="uid://beodmrtmbo66" path="res://Scripts/Tile.gd" id="1_71c85"]
+
+[resource]
+script = ExtResource("1_71c85")
+all_sides_same = true
+tile_id = 1
+weight = 1.0
+connects_to_north = Array[int]([0, 1, 2])
+connects_to_east = Array[int]([])
+connects_to_south = Array[int]([])
+connects_to_west = Array[int]([])
+metadata/_custom_type_script = "uid://beodmrtmbo66"
